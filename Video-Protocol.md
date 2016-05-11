@@ -1,4 +1,3 @@
-# Video Protocol #
 
 ## Start of image ##
 
